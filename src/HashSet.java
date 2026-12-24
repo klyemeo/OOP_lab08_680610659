@@ -156,7 +156,6 @@ public class HashSet<E> implements Set<E> {
         return map.keySet().toString();
     }
 
-    // ----------------------- ข้อ 2: Shortlex Comparator -----------------------
 
     public static Comparator<String> shortlexComparator() {
         return new Comparator<String>() {
